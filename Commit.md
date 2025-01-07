@@ -1,4 +1,5 @@
 ### Commit Message
+
 * feat : 새로운 기능 추가
 * fix : 버그 수정, 기능 수정
 * docs : 문서 수정
@@ -12,9 +13,6 @@
 
 예시 :
 
-* resource : 이미지 리소스, prefab 등의 코드와 상관없는 리소스 추가
-* feat : Add translation to missing strings
-* feat : Disable publishing
-* feat : Sort list context menu
-* feat : Resize minimize/delete handle icons so they take up the entire topbar
-* fix : Fix typo in cleanup.sh file
+`resource #이슈번호 : 이미지 리소스, prefab 등의 코드와 상관없는 리소스 추가`
+
+`feat #이슈번호 : User 엔티티 작성`
